@@ -86,4 +86,4 @@ Mock 데이터들을 Recharts로 시각화했습니다.
 
 ## 배포 링크
 
--
+[https://imaginative-crumble-059bbd.netlify.app/](https://imaginative-crumble-059bbd.netlify.app/)
